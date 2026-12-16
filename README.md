@@ -1,33 +1,33 @@
 <p align="center">
-  <a href="https://summerlx.me">
+  <a href="https://summerlx.me/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/head-id-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/head-id-light.svg">
-      <img alt="Summerlx · 夏夏" src="./assets/head-id-light.svg" width="396">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-head-left-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-head-left-light.svg">
+      <img alt="Summerlx 夏夏 — Sound, celestial atlases, and quiet machines." src="./assets/folio-head-left-light.svg" width="396">
     </picture>
   </a>
-  <a href="https://1cat.cat">
+  <a href="https://summerlx.me/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/head-cats-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/head-cats-light.svg">
-      <img alt="1cat procedural cats — delivering, pouncing, loafing" src="./assets/head-cats-light.svg" width="396">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-head-right-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-head-right-light.svg">
+      <img alt="Mars Ephemeris — Olympus Mons, Elysium Planitia, Lethe Vallis, Sirenum Fossae" src="./assets/folio-head-right-light.svg" width="396">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://summerlx.me/works/pulsar/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/portal-pulsar-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/portal-pulsar-light.svg">
-      <img alt="脉冲星 Pulsar — 拖首歌进去试听四声部 8-bit 芯片音乐" src="./assets/portal-pulsar-light.svg" width="396">
-    </picture>
-  </a>
   <a href="https://asavingtoken.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/portal-astrune-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/portal-astrune-light.svg">
-      <img alt="星弦 Astrune — 纯浏览器本地运行的音频转五线谱与古筝简谱工作台" src="./assets/portal-astrune-light.svg" width="396">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-01-astrune-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-01-astrune-light.svg">
+      <img alt="PLATE I · 星弦 Astrune — Acoustic Score Workbench (asavingtoken.com)" src="./assets/folio-01-astrune-light.svg" width="396">
+    </picture>
+  </a>
+  <a href="https://summerlx.me/works/pulsar/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-02-pulsar-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-02-pulsar-light.svg">
+      <img alt="PLATE II · 脉冲星 Pulsar — Four-Voice Chiptune Studio (summerlx.me/works/pulsar)" src="./assets/folio-02-pulsar-light.svg" width="396">
     </picture>
   </a>
 </p>
@@ -35,29 +35,27 @@
 <p align="center">
   <a href="https://1cat.cat/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/portal-1cat-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/portal-1cat-light.svg">
-      <img alt="1cat.cat — 每日猫画报、全球 16 处猫站实况与代码小猫" src="./assets/portal-1cat-light.svg" width="396">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-03-1cat-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-03-1cat-light.svg">
+      <img alt="PLATE III · 1cat 猫志 — Feline Almanac & 16 Live Stations (1cat.cat)" src="./assets/folio-03-1cat-light.svg" width="396">
     </picture>
   </a>
   <a href="https://summerlx.me/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/portal-mars-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/portal-mars-light.svg">
-      <img alt="诸神遗山 summerlx.me — 火星奥林匹斯山星历、点阵神像与文集" src="./assets/portal-mars-light.svg" width="396">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-04-mars-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-04-mars-light.svg">
+      <img alt="PLATE IV · 诸神遗山 Olympus — Personal Mars Codex & Essays (summerlx.me)" src="./assets/folio-04-mars-light.svg" width="396">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <sub>
-    Open Source ·
-    <a href="https://github.com/summerlx-me/pulsar"><strong>summerlx-me/pulsar</strong></a> (Apache-2.0) ·
-    <a href="https://github.com/longbridge/nsh"><strong>longbridge/nsh</strong></a> (Rust Native UI Contributor)
-    &nbsp;&nbsp;//&nbsp;&nbsp;
-    <a href="https://summerlx.me">summerlx.me</a> ·
-    <a href="https://1cat.cat">1cat.cat</a> ·
-    <a href="https://asavingtoken.com">asavingtoken.com</a> ·
+    OPEN SOURCE &nbsp;·&nbsp;
+    <a href="https://github.com/summerlx-me/pulsar"><b>summerlx-me/pulsar</b></a> (Apache-2.0 chiptune studio)
+    &nbsp;·&nbsp;
+    <a href="https://github.com/longbridge/nsh"><b>longbridge/nsh</b></a> (Rust native UI contributor)
+    &nbsp;·&nbsp;
     <a href="https://summerlx.me/feed.xml">RSS</a>
   </sub>
 </p>
