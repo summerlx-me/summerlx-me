@@ -50,11 +50,23 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/summerlx-me/pixelfood">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/folio-05-pixelfood-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/folio-05-pixelfood-light.svg">
+      <img alt="PLATE V · 食像 PixelFood-1B — Zero-Prompt 1B Offline Food-to-Pixel Model (github.com/summerlx-me/pixelfood)" src="./assets/folio-05-pixelfood-light.svg" width="796">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <sub>
     OPEN SOURCE &nbsp;·&nbsp;
-    <a href="https://github.com/summerlx-me/pulsar"><b>summerlx-me/pulsar</b></a> (Apache-2.0 chiptune studio)
+    <a href="https://github.com/summerlx-me/pixelfood"><b>summerlx-me/pixelfood</b></a> (1B pixel model)
     &nbsp;·&nbsp;
-    <a href="https://github.com/longbridge/nsh"><b>longbridge/nsh</b></a> (Rust native UI contributor)
+    <a href="https://github.com/summerlx-me/pulsar"><b>summerlx-me/pulsar</b></a> (chiptune studio)
+    &nbsp;·&nbsp;
+    <a href="https://github.com/longbridge/nsh"><b>longbridge/nsh</b></a> (Rust native UI)
     &nbsp;·&nbsp;
     <a href="https://summerlx.me/feed.xml">RSS</a>
   </sub>
